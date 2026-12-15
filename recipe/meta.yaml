@@ -3,14 +3,14 @@
 
 package:
   name: r-loader.java
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/SantanderMetGroup/loadeR.java/archive/refs/tags/v{{ version }}.tar.gz
   sha256: 9931f10099b2ba0951e67dd2d77e54675e344145ce9506f72198db29dbf848a5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
